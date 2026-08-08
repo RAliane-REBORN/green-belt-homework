@@ -1,11 +1,11 @@
-# Repository Name
+# Green Belt Homework
 
-This repository contains open-source documentation and materials.
+Open-source collection of Lean Six Sigma Green Belt weekly homework submissions.
 
 ## Contents
 
-See the files in this repository for detailed content.
+- Homework Week 1 (Word document and Excel spreadsheet)
 
 ## License
 
-MIT License - see LICENSE file for details.
+MIT License - see [LICENSE](LICENSE) for details.
